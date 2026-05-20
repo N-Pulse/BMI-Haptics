@@ -1,0 +1,10 @@
+../Core/Src/main.c:105:5:main	8	static
+../Core/Src/main.c:208:6:SystemClock_Config	88	static
+../Core/Src/main.c:252:6:ERM_Pulses	16	static
+../Core/Src/main.c:258:6:HAL_TIM_PeriodElapsedCallback	56	static
+../Core/Src/main.c:389:6:Start_System_Calibration	8	static
+../Core/Src/main.c:402:6:Debug_Set_ERM	24	static
+../Core/Src/main.c:415:6:Debug_Set_Servo	24	static
+../Core/Src/main.c:425:6:Debug_Print_Sensors	24	static
+../Core/Src/main.c:449:6:Test_Motors	24	static
+../Core/Src/main.c:495:6:Error_Handler	4	static,ignoring_inline_asm
